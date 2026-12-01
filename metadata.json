@@ -1,0 +1,6 @@
+{
+  "name": "SituationalCue — Situational English Course",
+  "description": "100% client-side conversational English course across 8 real-life scenarios (24 lessons): job interviews, travel, friends, work, phone support, doctor, living abroad, and oral exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
